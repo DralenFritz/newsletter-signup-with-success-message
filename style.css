@@ -1,0 +1,270 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+}
+
+#image img {
+    width: 100%;
+}
+
+.text {
+    margin: 1.2rem 1.2rem;
+}
+
+.text h1 {
+    font-weight: 700;
+    color: #242742;
+}
+
+.text p {
+    margin: 1.2rem 0;
+    color: #242742;
+    font-size: 0.95rem;
+}
+
+.list {
+    list-style-type: none;
+}
+
+li {
+    display: flex;
+    gap: 0.7rem;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+    color: #242742;
+}
+
+li svg {
+    width: 0.9rem;
+    height: 0.9rem;
+}
+
+.form {
+    margin-top: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #36384e;
+    font-weight: 700;
+    font-size: 0.65rem;
+}
+
+input {
+    width: 100%;
+    padding: 0.9rem;
+    color: #36384e;
+    border: 1px solid rgba(148, 148, 148, 0.5);
+    border-radius: 0.3rem;
+}
+
+input:hover {
+    cursor: pointer;
+}
+
+input::placeholder {
+    color: rgba(54, 56, 78, 0.5);
+}
+
+button {
+    width: 100%;
+    margin: 1rem 0;
+    padding: 1rem;
+    background-color: #242742;
+    color: #ffffff;
+    border: none;
+    font-weight: 700;
+    border-radius: 0.3rem;
+}
+
+button:hover {
+    cursor: pointer;
+    background: linear-gradient(to right, #f7437f, #fc7338);
+    transform: scale(1.02);
+}
+
+#desktop-image {
+    display: none;
+}
+
+.success-message {
+    margin: 1.2rem 1.2rem;
+    display: none;
+}
+
+.success-message.active {
+    margin: 15% 1.2rem;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.success-message.active h1 {
+    font-size: 2.5rem;
+    color: #242742;
+}
+
+.success-message.active p {
+    font-size: 0.9rem;
+    color: #242742;
+}
+
+#userEmail {
+    font-size: 0.9rem;
+    color: #242742;
+    font-weight: 700;
+}
+
+.success-message-desktop {
+    display: none;
+}
+
+.success-message-desktop.active {
+    display: block;
+    background-color: #ffffff;
+    max-width: 24rem;
+    padding: 1.8rem 2.8rem;
+    border-radius: 1.5rem;
+}
+
+.success-message-desktop.active img {
+    width: 2.8rem;
+    height: 2.8rem;
+}
+
+.success-message-desktop.active h1 {
+    font-size: 2.2rem;
+    color: #242742;
+    margin: 1.2rem 0;
+    letter-spacing: 0.01rem;
+}
+
+#userEmailDesktop {
+    font-size: 0.8rem;
+    color: #242742;
+    font-weight: 700;
+}
+
+.success-message-desktop.active p {
+    font-size: 0.8rem;
+    color: #242742;
+    margin-bottom: 1.5rem;
+}
+
+
+#dismiss-button-desktop {
+    width: 100%;
+    margin: 1rem 0;
+}
+
+/* make the email bold and arrange the success message for mobile */
+
+.success-message h1 {
+    font-weight: 700;
+    margin: 1.5rem 0;
+}
+
+.success-message p {
+    margin-bottom: 5rem;
+}
+
+
+form div {
+    display: flex;
+    justify-content: space-between;
+}
+
+span {
+    color: #ff6257;
+    font-weight: 700;
+    font-size: 0.65rem;
+}
+
+input:valid {
+    border: 1px solid #4BB543;
+}
+
+input:invalid {
+    border: 1px solid #ff6257;
+    background-color: rgba(255, 98, 87, 0.2);
+    color: #ff6257;
+}
+
+input:focus {
+    border: 1px solid rgba(148, 148, 148, 0.5);
+    color: #36384e;
+    background-color: transparent;
+}
+
+
+
+
+@media (min-width: 48rem) { /* 768px */
+
+    body {
+        background-color: rgba(54, 56, 78, 0.95);
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .container {
+        width: 53.125rem; /* 850px */
+        height: fit-content;
+        margin: 0 auto;  /* remove 20px later */
+        padding: 1.2rem;
+        background-color: #ffffff;
+        display: flex;
+        border-radius: 1rem;
+    }
+
+    #image {
+        display: none;
+    }
+
+    #desktop-image {
+        display: block;
+        flex-basis: 45%;
+    }
+
+    #desktop-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 0.5rem;
+    }
+
+    .text {
+        flex-basis: 55%;
+        padding-top: 2rem;
+        padding-left: 1.5rem;
+        padding-right: 2rem;
+    }
+
+    .text h1 {
+        font-size: 3rem;
+        letter-spacing: 0.04rem;
+    }
+
+    .text p {
+        font-size: 0.9rem;
+    }
+
+    .form {
+        margin-top: 2.8rem;
+    }
+
+    button {
+        margin: 1.5rem 0;
+    }
+
+}
